@@ -94,6 +94,8 @@ figure { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .loop .dot { display: none; } }
 .projects { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 16px; }
 .projects a { display: block; height: 100%; padding: 26px 26px 28px; text-decoration: none; background: #fff; border: 1px solid var(--ink); border-top: 6px solid var(--clay); transition: background .15s, color .15s; }
+.projects a.p2 { border-top-color: var(--gulf); }
+.projects a.p2 .tag { color: var(--gulf); }
 .projects .tag { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--clay); }
 .projects b { display: block; font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.15; margin-top: 10px; }
 .projects .desc { display: block; color: var(--muted); margin-top: 10px; }
@@ -184,9 +186,6 @@ footer .wrap { padding-top: 20px; padding-bottom: 22px; font-size: 13.5px; opaci
         <p class="mono">Systems thinking</p>
         <h2>I look for the loops.</h2>
         <p class="sub">Most problems are not a straight line from cause to effect. They circle back on themselves. Systems thinking is how I map those circles, find what keeps a problem alive, and spot where a small change makes a lasting difference.</p>
-        <ul class="applied">
-          <li><div><b>How factories forget what they know</b><span>A talk on lost know-how in paper mills, TAPPICon 2025.</span></div></li>
-        </ul>
       </div>
       <figure class="loop">
         <svg viewBox="0 0 400 400" role="img" aria-labelledby="loopTitle loopDesc">
@@ -222,6 +221,14 @@ footer .wrap { padding-top: 20px; padding-bottom: 22px; font-size: 13.5px; opaci
             <span class="tag">Interactive diagram</span>
             <b>Why a country keeps choosing coal</b>
             <span class="desc">Pakistan's power sector drawn as feedback loops, from my 2021 paper. Press play and watch the trap form, one loop at a time.</span>
+            <span class="go">Open the project →</span>
+          </a>
+        </li>
+        <li>
+          <a class="p2" href="memory.html">
+            <span class="tag">Interactive diagram</span>
+            <b>How a mill loses its memory</b>
+            <span class="desc">Why paper mills lose know-how when experienced people leave, and what pushes back. From a 2025 TAPPICon paper written with three co-authors.</span>
             <span class="go">Open the project →</span>
           </a>
         </li>
