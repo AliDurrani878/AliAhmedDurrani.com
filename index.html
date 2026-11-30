@@ -92,6 +92,15 @@ figure { margin: 0; }
 .loop .r { font-family: var(--display); font-style: italic; font-size: 34px; fill: var(--ochre); }
 .loop .rarc { fill: none; stroke: var(--ochre); stroke-width: 1.2; }
 @media (prefers-reduced-motion: reduce) { .loop .dot { display: none; } }
+.projects { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+.projects a { display: block; height: 100%; padding: 26px 26px 28px; text-decoration: none; background: #fff; border: 1px solid var(--ink); border-top: 6px solid var(--clay); transition: background .15s, color .15s; }
+.projects .tag { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--clay); }
+.projects b { display: block; font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.15; margin-top: 10px; }
+.projects .desc { display: block; color: var(--muted); margin-top: 10px; }
+.projects .go { display: inline-block; margin-top: 18px; font-family: var(--mono); font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; border-bottom: 2px solid var(--ochre); }
+.projects a:hover { background: var(--pine-deep); color: var(--paper); }
+.projects a:hover .desc { color: var(--paper); opacity: .85; }
+.projects a:hover .tag { color: var(--ochre); }
 .creative { background: var(--gulf); color: #fff; }
 .creative .mono { color: #fff; opacity: .8; }
 .creative .sub { color: #fff; opacity: .92; }
@@ -144,6 +153,7 @@ footer .wrap { padding-top: 20px; padding-bottom: 22px; font-size: 13.5px; opaci
       <a class="brand" href="#top">Ali Ahmed Durrani</a>
       <nav aria-label="Sections">
         <a href="#systems">Systems thinking</a>
+        <a href="#projects">Projects</a>
         <a href="#creative">Creative</a>
         <a href="#work">Industries</a>
         <a href="#contact">Contact</a>
@@ -175,7 +185,6 @@ footer .wrap { padding-top: 20px; padding-bottom: 22px; font-size: 13.5px; opaci
         <h2>I look for the loops.</h2>
         <p class="sub">Most problems are not a straight line from cause to effect. They circle back on themselves. Systems thinking is how I map those circles, find what keeps a problem alive, and spot where a small change makes a lasting difference.</p>
         <ul class="applied">
-          <li><a href="coal.html"><b>Why a country keeps choosing coal</b><span>A published study of Pakistan's power sector. Watch the loops, one at a time →</span></a></li>
           <li><div><b>How factories forget what they know</b><span>A talk on lost know-how in paper mills, TAPPICon 2025.</span></div></li>
         </ul>
       </div>
@@ -200,6 +209,23 @@ footer .wrap { padding-top: 20px; padding-bottom: 22px; font-size: 13.5px; opaci
         </svg>
         <figcaption class="mono">A loop of my own: each one feeds the next</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="band" id="projects">
+    <div class="wrap">
+      <p class="mono">Projects</p>
+      <h2>Things I've built to explain an idea.</h2>
+      <ul class="projects">
+        <li>
+          <a href="coal.html">
+            <span class="tag">Interactive diagram</span>
+            <b>Why a country keeps choosing coal</b>
+            <span class="desc">Pakistan's power sector drawn as feedback loops, from my 2021 paper. Press play and watch the trap form, one loop at a time.</span>
+            <span class="go">Open the project →</span>
+          </a>
+        </li>
+      </ul>
     </div>
   </section>
 
