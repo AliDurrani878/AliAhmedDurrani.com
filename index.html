@@ -4,295 +4,206 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ali Ahmed Durrani</title>
-<meta name="description" content="Ali Ahmed Durrani is a process engineer who designs water and process systems for heavy industry and teaches engineers to see them as systems.">
+<meta name="description" content="Ali Ahmed Durrani, process engineer. Water and process systems for chemicals, critical minerals, pulp and paper, and energy.">
 <link rel="canonical" href="https://aliahmeddurrani.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ali Ahmed Durrani">
-<meta property="og:description" content="Process engineering, systems thinking, and teaching. Water and process systems for heavy industry.">
+<meta property="og:description" content="Process engineer. Water and process systems for heavy industry.">
 <meta property="og:url" content="https://aliahmeddurrani.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: an engineering drawing sheet. Hairline rules, mono annotations,
-   one feedback-loop diagram as the hero, a drawing title block as the footer. */
+/* Layout idea: three colour bands, one job each. Pine: who I am and where to find me.
+   Paper: what I work on. Ochre: write to me. Single theme by choice. */
 :root {
-  --paper: #f2f5f1;
-  --panel: #e8ede8;
-  --ink: #18201c;
-  --muted: #56625c;
-  --rule: #c5cec7;
-  --accent: #0e5c4a;
+  color-scheme: light;
+  --pine: #0f4f41;
+  --pine-deep: #0a3b31;
+  --paper: #f3f5ef;
+  --ink: #17201c;
+  --muted: #55615b;
+  --rule: #c7d0c8;
+  --ochre: #e2ab3f;
+  --clay: #ad4429;
+  --gulf: #17707f;
   --display: "Newsreader", "Iowan Old Style", Georgia, serif;
   --body: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
   --gutter: clamp(20px, 5vw, 64px);
-  --measure: 62ch;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #0f1412; --panel: #161d1a; --ink: #e3e9e4; --muted: #93a19a;
-    --rule: #2b3530; --accent: #74c7ad; color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --paper: #0f1412; --panel: #161d1a; --ink: #e3e9e4; --muted: #93a19a;
-  --rule: #2b3530; --accent: #74c7ad; color-scheme: dark;
-}
-
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body {
-  margin: 0; background: var(--paper); color: var(--ink);
-  font-family: var(--body); font-size: 17px; line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
-a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
-a:hover { color: var(--accent); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--ochre); outline-offset: 3px; }
 h1, h2, h3 { font-family: var(--display); font-weight: 300; text-wrap: balance; margin: 0; }
 p { margin: 0; }
-
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter); }
-.mono { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-
-/* Header */
-header.site { border-bottom: 1px solid var(--rule); }
-header.site .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 32px; padding-top: 22px; padding-bottom: 18px; }
-.brand { font-family: var(--display); font-size: 21px; text-decoration: none; }
-nav { display: flex; flex-wrap: wrap; gap: 6px 26px; }
-nav a { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
-nav a:hover { color: var(--accent); }
+.mono { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
 
 /* Hero */
-.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-top: clamp(48px, 8vw, 104px); padding-bottom: clamp(48px, 8vw, 96px); }
-.hero h1 { font-size: clamp(36px, 5.2vw, 66px); line-height: 1.06; letter-spacing: -.015em; margin-top: 22px; }
-.hero h1 em { font-style: italic; color: var(--accent); }
-.hero .lede { max-width: 50ch; margin-top: 28px; color: var(--muted); font-size: 18px; }
-.hero .lede strong { color: var(--ink); font-weight: 500; }
-figure { margin: 0; }
-.loop svg { width: 100%; height: auto; display: block; max-width: 440px; margin: 0 auto; }
-.loop figcaption { margin-top: 10px; text-align: center; }
-.loop .ring { fill: none; stroke: var(--rule); stroke-width: 1.2; }
-.loop .head { fill: var(--accent); }
-.loop .node rect { fill: var(--paper); stroke: var(--ink); stroke-width: 1; }
-.loop .node .t { font-family: var(--display); font-size: 19px; fill: var(--ink); }
-.loop .node .s { font-family: var(--mono); font-size: 8.5px; letter-spacing: .06em; fill: var(--muted); text-transform: uppercase; }
-.loop .pol { font-family: var(--mono); font-size: 14px; fill: var(--accent); }
-.loop .r { font-family: var(--display); font-style: italic; font-size: 34px; fill: var(--accent); }
-.loop .rarc { fill: none; stroke: var(--accent); stroke-width: 1.2; }
-.loop .dot { fill: var(--accent); }
-@media (prefers-reduced-motion: reduce) { .loop .dot { display: none; } html { scroll-behavior: auto; } }
+.hero { background: var(--pine); color: var(--paper); }
+.top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 28px; padding-top: 22px; padding-bottom: 18px; border-bottom: 1px solid rgba(243, 245, 239, .22); }
+.brand { font-family: var(--display); font-size: 21px; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 6px 26px; }
+nav a { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; opacity: .8; }
+nav a:hover { opacity: 1; color: var(--ochre); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-top: clamp(44px, 7vw, 92px); padding-bottom: clamp(48px, 7vw, 96px); }
+.hello { color: var(--ochre); }
+.hero h1 { font-size: clamp(36px, 5vw, 62px); line-height: 1.07; letter-spacing: -.015em; margin-top: 18px; }
+.hero h1 em { font-style: italic; color: var(--ochre); }
+.profiles { display: grid; gap: 12px; }
+.profile { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 16px; padding: 18px 20px; text-decoration: none; border: 1px solid rgba(243, 245, 239, .4); background: var(--pine-deep); transition: background .15s, color .15s, border-color .15s; }
+.profile b { font-family: var(--display); font-weight: 400; font-size: 24px; line-height: 1.2; }
+.profile span { grid-column: 1; font-size: 14.5px; opacity: .8; }
+.profile i { grid-row: 1 / span 2; grid-column: 2; font-style: normal; font-family: var(--mono); font-size: 20px; color: var(--ochre); }
+.profile:hover { background: var(--ochre); border-color: var(--ochre); color: var(--ink); }
+.profile:hover i { color: var(--ink); }
 
-/* Sections */
-section { border-top: 1px solid var(--rule); }
-section .wrap { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px 48px; padding-top: clamp(40px, 6vw, 72px); padding-bottom: clamp(40px, 6vw, 72px); }
-section h2 { font-size: clamp(27px, 3.2vw, 38px); line-height: 1.15; max-width: 24ch; }
-.body > p { max-width: var(--measure); margin-top: 18px; color: var(--muted); }
-.body > p strong { color: var(--ink); font-weight: 500; }
+/* Bands */
+.band { padding: clamp(44px, 6.5vw, 84px) 0; }
+.band h2 { font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; max-width: 22ch; margin-top: 10px; }
+.band .mono { color: var(--muted); }
 
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; margin-top: 32px; }
-.item { border-top: 1px solid var(--rule); padding: 20px 0 24px; }
-.item h3 { font-family: var(--body); font-weight: 600; font-size: 16px; }
-.item p { color: var(--muted); font-size: 15.5px; margin-top: 6px; max-width: 46ch; }
+.cards { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.cards li { padding: 22px 20px 26px; color: #fff; min-width: 0; }
+.cards li:nth-child(1) { background: var(--pine); }
+.cards li:nth-child(2) { background: var(--gulf); }
+.cards li:nth-child(3) { background: var(--clay); }
+.cards li:nth-child(4) { background: var(--pine-deep); }
+.cards h3 { font-size: 25px; line-height: 1.15; }
+.cards p { margin-top: 10px; font-size: 15px; opacity: .92; }
 
-.teach { background: var(--panel); }
-.status { display: inline-block; margin-top: 28px; padding: 6px 10px; border: 1px solid var(--accent); color: var(--accent); font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+.areas { margin-top: 44px; border-top: 1px solid var(--rule); padding-top: 26px; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 16px 40px; }
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.chips li { font-size: 15px; padding: 7px 14px; border: 1px solid var(--ink); background: #fff; }
 
-.refs { list-style: none; margin: 32px 0 0; padding: 0; }
-.refs li { border-top: 1px solid var(--rule); padding: 20px 0 22px; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; }
-.refs .yr { font-family: var(--mono); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 3px; }
-.refs .ttl { font-family: var(--display); font-size: 21px; line-height: 1.3; max-width: 44ch; }
-.refs .meta { color: var(--muted); font-size: 15px; margin-top: 6px; max-width: 60ch; }
+/* Contact */
+.contact { background: var(--ochre); color: var(--ink); }
+.contact .mono { color: var(--ink); opacity: .7; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px 64px; align-items: start; }
+.contact p.note { margin-top: 14px; max-width: 36ch; }
+form { display: grid; gap: 14px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+label { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+input, textarea { display: block; width: 100%; margin-top: 6px; padding: 12px 13px; font: inherit; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 0; }
+textarea { min-height: 150px; resize: vertical; }
+input:focus-visible, textarea:focus-visible { outline: 2px solid var(--pine); outline-offset: 2px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+button { justify-self: start; font-family: var(--mono); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; padding: 13px 22px; border: 1px solid var(--pine-deep); background: var(--pine-deep); color: var(--paper); cursor: pointer; }
+button:hover { background: var(--ink); border-color: var(--ink); }
+button[disabled] { opacity: .6; cursor: progress; }
+#status { min-height: 1.6em; font-size: 15.5px; font-weight: 500; }
 
-.route { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 30px; font-family: var(--display); font-size: clamp(22px, 2.6vw, 30px); }
-.route span.arrow { color: var(--accent); font-family: var(--mono); font-size: 16px; }
-
-.contact .addr { font-family: var(--display); font-size: clamp(24px, 3.4vw, 40px); margin-top: 22px; display: inline-block; overflow-wrap: anywhere; }
-
-/* Title block footer */
-footer .wrap { padding-top: 32px; padding-bottom: 40px; }
-.titleblock { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; border: 1px solid var(--ink); }
-.titleblock div { padding: 10px 14px 12px; border-right: 1px solid var(--ink); min-width: 0; }
-.titleblock div:last-child { border-right: 0; }
-.titleblock .k { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-.titleblock .v { font-family: var(--mono); font-size: 13px; margin-top: 2px; font-variant-numeric: tabular-nums; }
-.fine { margin-top: 16px; color: var(--muted); font-size: 13.5px; max-width: 78ch; }
+footer { background: var(--pine-deep); color: var(--paper); }
+footer .wrap { padding-top: 20px; padding-bottom: 22px; font-size: 13.5px; opacity: .8; }
 
 @media (max-width: 860px) {
-  .hero .wrap { grid-template-columns: minmax(0, 1fr); }
-  section .wrap { grid-template-columns: minmax(0, 1fr); }
-  .grid { grid-template-columns: minmax(0, 1fr); }
-  .titleblock { grid-template-columns: 1fr 1fr; }
-  .titleblock div:nth-child(2) { border-right: 0; }
-  .titleblock div:nth-child(-n+2) { border-bottom: 1px solid var(--ink); }
+  .hero-grid, .contact-grid, .areas { grid-template-columns: minmax(0, 1fr); }
+  .cards { grid-template-columns: 1fr 1fr; }
 }
+@media (max-width: 520px) { .cards, .row { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
 
-<header class="site">
+<header class="hero" id="top">
   <div class="wrap">
-    <a class="brand" href="#top">Ali Ahmed Durrani</a>
-    <nav aria-label="Sections">
-      <a href="#practice">Practice</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#research">Research</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="top">
+      <a class="brand" href="#top">Ali Ahmed Durrani</a>
+      <nav aria-label="Sections">
+        <a href="#profiles">Profiles</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <p class="mono hello">Hello, I'm Ali · Process engineer</p>
+        <h1>I design water and process systems for heavy industry, and I like to know how they behave <em>over time</em>.</h1>
+      </div>
+      <div class="profiles" id="profiles">
+        <a class="profile" href="https://www.linkedin.com/in/ali-ahmed-durrani-systemsthinking-sustainability-mapping-specialist/" rel="noopener"><b>LinkedIn</b><span>Career and experience</span><i aria-hidden="true">→</i></a>
+        <a class="profile" href="https://scholar.google.com/citations?user=3VGpYXIAAAAJ&amp;hl=en" rel="noopener"><b>Google Scholar</b><span>Publications and citations</span><i aria-hidden="true">→</i></a>
+        <a class="profile" href="https://www.researchgate.net/profile/Ali-Durrani-3" rel="noopener"><b>ResearchGate</b><span>Papers and research profile</span><i aria-hidden="true">→</i></a>
+      </div>
+    </div>
   </div>
 </header>
 
-<main id="top">
-  <div class="hero">
+<main>
+  <section class="band" id="work">
     <div class="wrap">
-      <div>
-        <p class="mono">Process engineering · Systems thinking · Birmingham, Alabama</p>
-        <h1>I design the water and process systems behind heavy industry, and teach engineers to see them <em>as systems</em>.</h1>
-        <p class="lede">A chemical engineer working on chemical plants, critical-minerals refining and industrial wastewater treatment. <strong>Interested in systems that hold up over time.</strong></p>
-      </div>
-      <figure class="loop">
-        <svg viewBox="0 0 400 400" role="img" aria-labelledby="loopTitle loopDesc">
-          <title id="loopTitle">Reinforcing loop: practice, research, teaching</title>
-          <desc id="loopDesc">A causal loop diagram. Practice strengthens research, research strengthens teaching, and teaching strengthens practice.</desc>
-          <circle class="ring" cx="200" cy="205" r="130"/>
-          <circle class="dot" r="4">
-            <animateMotion dur="14s" repeatCount="indefinite" path="M200,75 A130,130 0 1,1 199.9,75"/>
-          </circle>
-          <polygon class="head" points="0,-5 11,0 0,5" transform="translate(312.6,140) rotate(60)"/>
-          <polygon class="head" points="0,-5 11,0 0,5" transform="translate(200,335) rotate(180)"/>
-          <polygon class="head" points="0,-5 11,0 0,5" transform="translate(87.4,140) rotate(300)"/>
-          <text class="pol" x="330" y="132">+</text>
-          <text class="pol" x="196" y="360">+</text>
-          <text class="pol" x="60" y="132">+</text>
-          <path class="rarc" d="M178,205 A22,22 0 1,1 200,227"/>
-          <polygon class="head" points="0,-4 8,0 0,4" transform="translate(200,227) rotate(180)"/>
-          <text class="r" x="200" y="216" text-anchor="middle">R</text>
-          <g class="node">
-            <rect x="135" y="50" width="130" height="50"/>
-            <text class="t" x="200" y="74" text-anchor="middle">Practice</text>
-            <text class="s" x="200" y="90" text-anchor="middle">Design real plants</text>
-          </g>
-          <g class="node">
-            <rect x="247.6" y="245" width="130" height="50"/>
-            <text class="t" x="312.6" y="269" text-anchor="middle">Research</text>
-            <text class="s" x="312.6" y="285" text-anchor="middle">Model the behaviour</text>
-          </g>
-          <g class="node">
-            <rect x="22.4" y="245" width="130" height="50"/>
-            <text class="t" x="87.4" y="269" text-anchor="middle">Teaching</text>
-            <text class="s" x="87.4" y="285" text-anchor="middle">Explain it plainly</text>
-          </g>
-        </svg>
-        <figcaption class="mono">Fig. 1 · Reinforcing loop (R), causal loop notation</figcaption>
-      </figure>
-    </div>
-  </div>
-
-  <section id="practice">
-    <div class="wrap">
-      <p class="mono">Practice</p>
-      <div class="body">
-        <h2>Process design, from first concept to issued-for-construction.</h2>
-        <p>My day-to-day work is in engineering, procurement and construction: front-end loading studies, detailed design, equipment specification and the permits that let a plant operate. The method stays the same across projects. Audit the inputs, cite the standard, and keep confirmed data separate from assumptions.</p>
-        <div class="grid">
-          <div class="item"><h3>Water and wastewater treatment</h3><p>Treatment trains, operating philosophies and consumables for industrial effluents.</p></div>
-          <div class="item"><h3>Hydrometallurgy and critical minerals</h3><p>Process design for lithium and rare-earth recovery, with reconciled mass balances.</p></div>
-          <div class="item"><h3>Chemical process systems</h3><p>Feed systems, scrubbers and utilities for chemical plants, through detailed design.</p></div>
-          <div class="item"><h3>Environmental permitting</h3><p>Air, water and underground injection control, built on defensible calculations.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="teaching" class="teach">
-    <div class="wrap">
-      <p class="mono">Teaching</p>
-      <div class="body">
-        <h2>Systems thinking for people who build physical things.</h2>
-        <p>Most systems-thinking material is written for managers. I am writing it for process engineers: the people who already draw mass balances and control loops, and who can use the same habits to read feedback in a project, a plant or a policy.</p>
-        <div class="grid">
-          <div class="item"><h3>Causal loop diagrams</h3><p>Finding the reinforcing and balancing loops behind a recurring plant or project problem.</p></div>
-          <div class="item"><h3>Stock-and-flow models</h3><p>Turning a diagram into a model you can run, test and argue with.</p></div>
-          <div class="item"><h3>System archetypes</h3><p>Fixes that fail, shifting the burden, growth and under-investment, in industrial settings.</p></div>
-          <div class="item"><h3>Engineering judgement</h3><p>Separating what is measured from what is assumed, and saying so on the page.</p></div>
-        </div>
-        <span class="status">Essays and short courses in preparation</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="research">
-    <div class="wrap">
-      <p class="mono">Research</p>
-      <div class="body">
-        <h2>Published work and talks.</h2>
-        <ul class="refs">
-          <li>
-            <span class="yr">2021</span>
-            <div>
-              <p class="ttl"><a href="https://doi.org/10.3390/eng2030019" rel="noopener">Analysis of Electric Power Generation Growth in Pakistan: Falling into the Vicious Cycle of Coal</a></p>
-              <p class="meta">Durrani, A.A.; Khan, I.A.; Ahmad, M.I. <i>Eng</i> 2021, 2(3), 296–311. A causal loop and stock-and-flow study of national energy policy.</p>
-            </div>
-          </li>
-          <li>
-            <span class="yr">2025</span>
-            <div>
-              <p class="ttl">TAPPICon 2025</p>
-              <p class="meta">Conference presentation.</p>
-            </div>
-          </li>
-          <li>
-            <span class="yr">—</span>
-            <div>
-              <p class="ttl">Superhydrophobic membranes for membrane distillation</p>
-              <p class="meta">Published research on membrane surfaces for desalination and water recovery.</p>
-            </div>
-          </li>
+      <p class="mono">Industries</p>
+      <h2>Where I work.</h2>
+      <ul class="cards">
+        <li><h3>Chemicals</h3><p>Feed systems, scrubbers and utilities for chemical plants.</p></li>
+        <li><h3>Critical minerals</h3><p>Lithium refining and rare-earth recovery.</p></li>
+        <li><h3>Pulp and paper</h3><p>Mill processes and operating knowledge.</p></li>
+        <li><h3>Energy</h3><p>Low-carbon fuels and power system modelling.</p></li>
+      </ul>
+      <div class="areas">
+        <p class="mono">Areas of work</p>
+        <ul class="chips">
+          <li>Process design</li>
+          <li>Water and wastewater treatment</li>
+          <li>Hydrometallurgy</li>
+          <li>Mass and energy balances</li>
+          <li>Equipment specification</li>
+          <li>Environmental permitting</li>
+          <li>System dynamics modelling</li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section id="about">
-    <div class="wrap">
-      <p class="mono">About</p>
-      <div class="body">
-        <h2>Trained in three places that do engineering differently.</h2>
-        <div class="route" aria-label="Peshawar, then Abu Dhabi, then Alabama">
-          <span>Peshawar</span><span class="arrow" aria-hidden="true">──▶</span>
-          <span>Abu Dhabi</span><span class="arrow" aria-hidden="true">──▶</span>
-          <span>Alabama</span>
+  <section class="band contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="mono">Contact</p>
+        <h2>Send me a message.</h2>
+        <p class="note">It comes straight to my inbox. Leave your email and I'll reply there.</p>
+      </div>
+      <form id="msg" action="https://formspree.io/f/xvkajoqj" method="POST" novalidate>
+        <div class="row">
+          <label for="f-name">Your name<input id="f-name" name="name" type="text" autocomplete="name" required></label>
+          <label for="f-email">Your email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
         </div>
-        <p>I studied chemical engineering at the University of Engineering and Technology, Peshawar, and now practise as a process engineer in Birmingham, Alabama. My interests sit where engineering meets its consequences: water, energy, critical minerals and the long-term behaviour of the systems we build.</p>
-        <p>I learn in order to teach. This site is where that work will be published.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <p class="mono">Contact</p>
-      <div class="body">
-        <h2>For teaching, speaking and writing enquiries.</h2>
-        <a class="addr" href="mailto:adurrani878@gmail.com">adurrani878@gmail.com</a>
-      </div>
+        <label for="f-message">Message<textarea id="f-message" name="message" required></textarea></label>
+        <div class="hp" aria-hidden="true"><label for="f-gotcha">Leave this empty<input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <button id="send" type="submit">Send message</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="titleblock">
-      <div><p class="k">Title</p><p class="v">Ali Ahmed Durrani · Personal site</p></div>
-      <div><p class="k">Rev</p><p class="v">A</p></div>
-      <div><p class="k">Date</p><p class="v">2026-11-29</p></div>
-      <div><p class="k">Sheet</p><p class="v">1 of 1</p></div>
-    </div>
-    <p class="fine">Views are my own and not those of any employer or client. Material on this site is educational and is not an offer of professional engineering services.</p>
-  </div>
+  <div class="wrap">© 2026 Ali Ahmed Durrani. Views are my own and not those of any employer or client.</div>
 </footer>
 
+<script>
+(function () {
+  var form = document.getElementById('msg'), status = document.getElementById('status'), btn = document.getElementById('send');
+  function say(t) { status.textContent = t; }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = form.elements.name.value.trim(), email = form.elements.email.value.trim(), message = form.elements.message.value.trim();
+    if (!name || !message) { say('Add your name and a message, then send again.'); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say('That email address looks incomplete. Check it and send again.'); return; }
+    if (form.action.indexOf('FORM_ID') !== -1) { say('This form is not connected yet. It will work once the site owner finishes setup.'); return; }
+    btn.disabled = true; say('Sending…');
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      .then(function (r) {
+        if (r.ok) { form.reset(); say('Message sent. Thank you, I will reply by email.'); }
+        else { say('The message did not send. Try again in a minute.'); }
+      })
+      .catch(function () { say('The message did not send. Check your connection and try again.'); })
+      .then(function () { btn.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>
