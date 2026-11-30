@@ -239,11 +239,11 @@ svg.N .edge.on, svg.N .delay.on { stroke: var(--pine); } svg.N .sign.on { fill: 
     document.getElementById('capTitle').textContent = s.title; document.getElementById('capText').textContent = s.text;
     Array.prototype.forEach.call(stepsBox.children, function (b, j) { b.setAttribute('aria-pressed', j === cur ? 'true' : 'false'); });
   }
-  function stop() { if (timer) { clearInterval(timer); timer = null; playBtn.textContent = 'Play'; } }
+  function stop() { if (timer) { clearTimeout(timer); timer = null; playBtn.textContent = 'Play'; } }
   playBtn.addEventListener('click', function () {
     if (timer) { stop(); return; }
     playBtn.textContent = 'Pause'; show(cur >= STEPS.length - 1 ? 1 : cur + 1);
-    timer = setInterval(function () { if (cur >= STEPS.length - 1) { stop(); return; } show(cur + 1); }, 7000);
+    (function tick() { timer = setTimeout(function () { if (cur >= STEPS.length - 1) { stop(); return; } show(cur + 1); tick(); }, 4500 + STEPS[cur].edges.length * 500); })();
   });
   document.getElementById('next').addEventListener('click', function () { stop(); show(cur + 1); });
   document.getElementById('prev').addEventListener('click', function () { stop(); show(cur - 1); });
