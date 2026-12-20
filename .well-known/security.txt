@@ -1,0 +1,4 @@
+Contact: https://aliahmeddurrani.com/#contact
+Expires: 2027-12-20T00:00:00Z
+Preferred-Languages: en
+Canonical: https://aliahmeddurrani.com/.well-known/security.txt

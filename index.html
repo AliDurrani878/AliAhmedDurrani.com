@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ali Ahmed Durrani</title>
 <meta name="description" content="Ali Ahmed Durrani. Chemical engineer, systems thinker, always learning.">
@@ -10,142 +12,8 @@
 <meta property="og:title" content="Ali Ahmed Durrani">
 <meta property="og:description" content="Engineer. Systems thinker. Always learning.">
 <meta property="og:url" content="https://aliahmeddurrani.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
-<style>
-/* Layout idea: three colour bands, one job each. Pine: who I am and where to find me.
-   Paper: what I work on. Ochre: write to me. Single theme by choice. */
-:root {
-  color-scheme: light;
-  --pine: #0f4f41;
-  --pine-deep: #0a3b31;
-  --paper: #f3f5ef;
-  --ink: #17201c;
-  --muted: #55615b;
-  --rule: #c7d0c8;
-  --ochre: #e2ab3f;
-  --clay: #ad4429;
-  --gulf: #17707f;
-  --display: "Newsreader", "Iowan Old Style", Georgia, serif;
-  --body: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
-  --gutter: clamp(20px, 5vw, 64px);
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
-a { color: inherit; }
-:focus-visible { outline: 2px solid var(--ochre); outline-offset: 3px; }
-h1, h2, h3 { font-family: var(--display); font-weight: 300; text-wrap: balance; margin: 0; }
-p { margin: 0; }
-.wrap { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter); }
-.mono { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
-
-/* Hero */
-.hero { background: var(--pine); color: var(--paper); }
-.banner { display: block; width: 100%; height: auto; min-height: 190px; max-height: 440px; object-fit: cover; object-position: 40% center; }
-.top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 28px; padding-top: 22px; padding-bottom: 18px; }
-.brand { font-family: var(--display); font-size: 21px; text-decoration: none; }
-nav { display: flex; flex-wrap: wrap; gap: 6px 26px; }
-nav a { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; opacity: .8; }
-nav a:hover { opacity: 1; color: var(--ochre); }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-top: clamp(36px, 5vw, 64px); padding-bottom: clamp(48px, 7vw, 96px); }
-.hello { color: var(--ochre); }
-.hero h1 { font-size: clamp(36px, 5vw, 62px); line-height: 1.07; letter-spacing: -.015em; margin-top: 18px; }
-.hero h1 em { font-style: italic; color: var(--ochre); }
-.hero .lede { max-width: 46ch; margin-top: 24px; font-size: 18.5px; opacity: .88; }
-.profiles { display: grid; gap: 12px; }
-.profile { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 16px; padding: 18px 20px; text-decoration: none; border: 1px solid rgba(243, 245, 239, .4); background: var(--pine-deep); transition: background .15s, color .15s, border-color .15s; }
-.profile b { font-family: var(--display); font-weight: 400; font-size: 24px; line-height: 1.2; }
-.profile span { grid-column: 1; font-size: 14.5px; opacity: .8; }
-.profile i { grid-row: 1 / span 2; grid-column: 2; font-style: normal; font-family: var(--mono); font-size: 20px; color: var(--ochre); }
-.profile:hover { background: var(--ochre); border-color: var(--ochre); color: var(--ink); }
-.profile:hover i { color: var(--ink); }
-
-/* Bands */
-.band { padding: clamp(44px, 6.5vw, 84px) 0; }
-.band h2 { font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; max-width: 22ch; margin-top: 10px; }
-.band .mono { color: var(--muted); }
-
-.band .sub { color: var(--muted); max-width: 54ch; margin-top: 16px; font-size: 18px; }
-.two { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px 56px; align-items: center; }
-.systems { background: var(--pine-deep); color: var(--paper); }
-.systems .mono { color: var(--ochre); }
-.systems .sub { color: var(--paper); opacity: .88; }
-.applied { list-style: none; margin: 30px 0 0; padding: 0; }
-.applied li { border-top: 1px solid rgba(243, 245, 239, .25); }
-.applied li > * { display: block; padding: 16px 0; text-decoration: none; }
-.applied b { display: block; font-family: var(--display); font-weight: 400; font-size: 23px; line-height: 1.25; }
-.applied span { display: block; font-size: 15px; opacity: .8; margin-top: 3px; }
-.applied a:hover b { color: var(--ochre); }
-figure { margin: 0; }
-.loop svg { width: 100%; height: auto; display: block; max-width: 420px; margin: 0 auto; }
-.loop figcaption { margin-top: 8px; text-align: center; opacity: .75; }
-.loop .ring { fill: none; stroke: rgba(243, 245, 239, .35); stroke-width: 1.2; }
-.loop .head, .loop .dot { fill: var(--ochre); }
-.loop .node rect { fill: var(--pine); stroke: var(--paper); stroke-width: 1; }
-.loop .node .t { font-family: var(--display); font-size: 19px; fill: var(--paper); }
-.loop .node .s { font-family: var(--mono); font-size: 8.5px; letter-spacing: .06em; fill: rgba(243, 245, 239, .78); text-transform: uppercase; }
-.loop .pol { font-family: var(--mono); font-size: 14px; fill: var(--ochre); }
-.loop .r { font-family: var(--display); font-style: italic; font-size: 34px; fill: var(--ochre); }
-.loop .rarc { fill: none; stroke: var(--ochre); stroke-width: 1.2; }
-@media (prefers-reduced-motion: reduce) { .loop .dot { display: none; } }
-.projects { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 16px; }
-.projects a { display: block; height: 100%; padding: 26px 26px 28px; text-decoration: none; background: #fff; border: 1px solid var(--ink); border-top: 6px solid var(--clay); transition: background .15s, color .15s; }
-.projects a.p2 { border-top-color: var(--gulf); }
-.projects a.p2 .tag { color: var(--gulf); }
-.projects .tag { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--clay); }
-.projects b { display: block; font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.15; margin-top: 10px; }
-.projects .desc { display: block; color: var(--muted); margin-top: 10px; }
-.projects .go { display: inline-block; margin-top: 18px; font-family: var(--mono); font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; border-bottom: 2px solid var(--ochre); }
-.projects a:hover { background: var(--pine-deep); color: var(--paper); }
-.projects a:hover .desc { color: var(--paper); opacity: .85; }
-.projects a:hover .tag { color: var(--ochre); }
-.creative { background: var(--gulf); color: #fff; }
-.creative .mono { color: #fff; opacity: .8; }
-.creative .sub { color: #fff; opacity: .92; }
-.cards h3 { margin: 0; }
-.cards { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-.cards li { padding: 26px 20px 28px; color: #fff; min-width: 0; }
-.cards li:nth-child(1) { background: var(--pine); }
-.cards li:nth-child(2) { background: var(--gulf); }
-.cards li:nth-child(3) { background: var(--clay); }
-.cards li:nth-child(4) { background: var(--pine-deep); }
-.cards h3 { font-size: 25px; line-height: 1.15; }
-.cards p { margin-top: 10px; font-size: 15px; opacity: .92; }
-
-.areas { margin-top: 44px; border-top: 1px solid var(--rule); padding-top: 26px; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 16px 40px; }
-.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-.chips li { font-size: 15px; padding: 7px 14px; border: 1px solid var(--ink); background: #fff; }
-
-/* Contact */
-.contact { background: var(--ochre); color: var(--ink); }
-.contact .mono { color: var(--ink); opacity: .7; }
-.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px 64px; align-items: start; }
-.contact p.note { margin-top: 14px; max-width: 36ch; }
-form { display: grid; gap: 14px; }
-.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-label { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
-input, textarea { display: block; width: 100%; margin-top: 6px; padding: 12px 13px; font: inherit; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 0; }
-textarea { min-height: 150px; resize: vertical; }
-input:focus-visible, textarea:focus-visible { outline: 2px solid var(--pine); outline-offset: 2px; }
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-button { justify-self: start; font-family: var(--mono); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; padding: 13px 22px; border: 1px solid var(--pine-deep); background: var(--pine-deep); color: var(--paper); cursor: pointer; }
-button:hover { background: var(--ink); border-color: var(--ink); }
-button[disabled] { opacity: .6; cursor: progress; }
-#status { min-height: 1.6em; font-size: 15.5px; font-weight: 500; }
-
-footer { background: var(--pine-deep); color: var(--paper); }
-footer .wrap { padding-top: 20px; padding-bottom: 22px; font-size: 13.5px; opacity: .8; }
-
-@media (max-width: 860px) {
-  .hero-grid, .contact-grid, .areas, .two { grid-template-columns: minmax(0, 1fr); }
-  .cards { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 520px) { .cards, .row { grid-template-columns: minmax(0, 1fr); } }
-</style>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/index.css">
 </head>
 <body>
 
@@ -262,14 +130,14 @@ footer .wrap { padding-top: 20px; padding-bottom: 22px; font-size: 13.5px; opaci
       <div>
         <p class="mono">Contact</p>
         <h2>Send me a message.</h2>
-        <p class="note">It comes straight to my inbox. Leave your email and I'll reply there.</p>
+        <p class="note">It comes straight to my inbox. Leave your email and I'll reply there. The form is delivered by Formspree.</p>
       </div>
-      <form id="msg" action="https://formspree.io/f/xvkajoqj" method="POST" novalidate>
+      <form id="msg" action="https://formspree.io/f/xvkajoqj" method="POST" referrerpolicy="origin" novalidate>
         <div class="row">
-          <label for="f-name">Your name<input id="f-name" name="name" type="text" autocomplete="name" required></label>
-          <label for="f-email">Your email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+          <label for="f-name">Your name<input id="f-name" name="name" type="text" autocomplete="name" maxlength="100" required></label>
+          <label for="f-email">Your email<input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required></label>
         </div>
-        <label for="f-message">Message<textarea id="f-message" name="message" required></textarea></label>
+        <label for="f-message">Message<textarea id="f-message" name="message" maxlength="4000" required></textarea></label>
         <div class="hp" aria-hidden="true"><label for="f-gotcha">Leave this empty<input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label></div>
         <button id="send" type="submit">Send message</button>
         <p id="status" role="status" aria-live="polite"></p>
@@ -282,26 +150,6 @@ footer .wrap { padding-top: 20px; padding-bottom: 22px; font-size: 13.5px; opaci
   <div class="wrap">© 2026 Ali Ahmed Durrani. Views are my own and not those of any employer or client.</div>
 </footer>
 
-<script>
-(function () {
-  var form = document.getElementById('msg'), status = document.getElementById('status'), btn = document.getElementById('send');
-  function say(t) { status.textContent = t; }
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = form.elements.name.value.trim(), email = form.elements.email.value.trim(), message = form.elements.message.value.trim();
-    if (!name || !message) { say('Add your name and a message, then send again.'); return; }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say('That email address looks incomplete. Check it and send again.'); return; }
-    if (form.action.indexOf('FORM_ID') !== -1) { say('This form is not connected yet. It will work once the site owner finishes setup.'); return; }
-    btn.disabled = true; say('Sending…');
-    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
-      .then(function (r) {
-        if (r.ok) { form.reset(); say('Message sent. Thank you, I will reply by email.'); }
-        else { say('The message did not send. Try again in a minute.'); }
-      })
-      .catch(function () { say('The message did not send. Check your connection and try again.'); })
-      .then(function () { btn.disabled = false; });
-  });
-})();
-</script>
+<script src="js/index.js" defer></script>
 </body>
 </html>
